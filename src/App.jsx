@@ -3,6 +3,7 @@ import Papa from 'papaparse'
 import KpiCard from './components/KpiCard'
 import DailySalesChart from './components/DailySalesChart'
 import BranchSalesChart from './components/BranchSalesChart'
+import CustomerSection from './components/CustomerSection'
 import { buildDashboard, cleanRows, formatBaht, formatNumber } from './lib/metrics'
 
 function App() {
@@ -56,6 +57,9 @@ function App() {
 
         <DailySalesChart data={dashboard.daily} />
         <BranchSalesChart data={dashboard.branches} />
+
+        {/* ส่วนข้อมูลลูกค้าสมาชิก (การบ้านที่ 2) · โหลด customers_clean.csv เอง */}
+        <CustomerSection />
       </main>
     </div>
   )
