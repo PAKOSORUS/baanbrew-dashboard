@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* ธีมสีร้านกาแฟโทนเขียว: ประกาศครั้งเดียว แล้วใช้เป็นคลาสได้เลย
+   เช่น bg-brew-house, text-brew-green, bg-brew-cream */
+@theme {
+  --color-brew-house: #1e3932;  /* เขียวเข้มเกือบดำ: แถบหัวเว็บ */
+  --color-brew-green: #006241;  /* เขียวหลัก: เส้นค่าเฉลี่ย, ตัวเลขเด่น */
+  --color-brew-accent: #00754a; /* เขียวสด: แท่งกราฟ */
+  --color-brew-light: #d4e9e2;  /* เขียวอ่อน: พื้นหลังจุดเน้น */
+  --color-brew-cream: #f2f0eb;  /* ครีม: พื้นหลังหน้าเว็บ */
+  --color-brew-gold: #cba258;   /* ทอง: เส้นเน้นเล็กๆ */
+}
